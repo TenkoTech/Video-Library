@@ -1,0 +1,14 @@
+[package]
+name = "tenko-layout-videos"
+version = "0.3.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tenko_plugin"
+crate-type = ["cdylib"]
+
+[dependencies]
+tenko-layout-sdk = { path = "sdk" }
+
+[workspace]

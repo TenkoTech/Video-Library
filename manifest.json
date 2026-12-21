@@ -1,0 +1,69 @@
+{
+  "id": "tenko.panel.videos",
+  "name": "Video Library layouts",
+  "version": "0.3.2",
+  "description": "Arrange the Video Library. Choose the order of the server, secure sharing and library blocks, and hide sharing while no session runs. Show videos as cards or rows with the details you choose, folders first, and open them in the panel or the video popup. Tenko keeps the local server, sharing and every file.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "videos"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Video Library layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "browse",
+          "options": [
+            {
+              "value": "browse",
+              "label": "File names"
+            },
+            {
+              "value": "recent",
+              "label": "Recently modified"
+            },
+            {
+              "value": "files",
+              "label": "Large files"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "video-library",
+      "description": "Browse the Video Library and find its playback, server and secure sharing controls.",
+      "keywords": [
+        "video library",
+        "video player",
+        "video server",
+        "play video",
+        "video sharing"
+      ],
+      "domains": [
+        "documents",
+        "navigation",
+        "settings"
+      ]
+    }
+  }
+}

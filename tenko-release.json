@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.videos",
+  "tag": "v0.3.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8579,
+      "sha256": "67989eb8634ed8c2c9a2510ac67748d38e7c3d5c59b45db7923a233aa1c8806f"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 208,
+      "sha256": "6ad712698115dc3c1f18216a98f76f9b5e021956b058e939935a248c76f0e360"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2230,
+      "sha256": "46384ac253ce44b54ada44d6bfae6f0a66e874f8dfe48cfe965012f1f80ad7a2"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1793,
+      "sha256": "ca434ed722554f6c9acc23f3ffac6165ca461b5127b68da0355882da7711b74f"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 10912,
+      "sha256": "d70327bf9a56cb8ffea7c922f18129f67ceafbeeddbf3363c8b6bda5aa006f23"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "d12030011b6e425f08c0e44c1c5486fb3507ff8b674578d684a40ace34b74bab.json",
+      "bytes": 27625,
+      "sha256": "d12030011b6e425f08c0e44c1c5486fb3507ff8b674578d684a40ace34b74bab"
+    },
+    {
+      "path": "tenko.panel.videos-0.3.2.tar.gz",
+      "bytes": 56527,
+      "sha256": "219de60f942e79cc51670d30efb80a2c8e909bbb74cbb57f6d3d67ac66c99887"
+    }
+  ]
+}
