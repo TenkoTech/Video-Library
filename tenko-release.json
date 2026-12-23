@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.videos",
-  "tag": "v0.3.2",
+  "tag": "v0.3.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2230,
-      "sha256": "46384ac253ce44b54ada44d6bfae6f0a66e874f8dfe48cfe965012f1f80ad7a2"
+      "sha256": "7508a06a44bfa728cbe78b307cf1bdfe14d680b8073f8177808946c183491eb1"
     },
     {
       "path": "manifest.json",
-      "bytes": 1793,
-      "sha256": "ca434ed722554f6c9acc23f3ffac6165ca461b5127b68da0355882da7711b74f"
+      "bytes": 1975,
+      "sha256": "32322d380eccaa69d380c953a4e7f6ca2d01b1b4e741e74d225899866627875f"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "d12030011b6e425f08c0e44c1c5486fb3507ff8b674578d684a40ace34b74bab.json",
-      "bytes": 27625,
-      "sha256": "d12030011b6e425f08c0e44c1c5486fb3507ff8b674578d684a40ace34b74bab"
+      "path": "a69deb8b0e4a29523c4cce7ee21e8bcb5607af758dc710f09bdbb52cacf14501.json",
+      "bytes": 27839,
+      "sha256": "a69deb8b0e4a29523c4cce7ee21e8bcb5607af758dc710f09bdbb52cacf14501"
     },
     {
-      "path": "tenko.panel.videos-0.3.2.tar.gz",
-      "bytes": 56527,
-      "sha256": "219de60f942e79cc51670d30efb80a2c8e909bbb74cbb57f6d3d67ac66c99887"
+      "path": "tenko.panel.videos-0.3.3.tar.gz",
+      "bytes": 56594,
+      "sha256": "b80cff07c28f1edd9c36c883cc9d84e07aefc1350450497a9459428bc6017f81"
     }
   ]
 }

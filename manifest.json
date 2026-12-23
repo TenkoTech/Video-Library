@@ -1,9 +1,23 @@
 {
   "id": "tenko.panel.videos",
   "name": "Video Library layouts",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Arrange the Video Library. Choose the order of the server, secure sharing and library blocks, and hide sharing while no session runs. Show videos as cards or rows with the details you choose, folders first, and open them in the panel or the video popup. Tenko keeps the local server, sharing and every file.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault"
+    ],
+    "optional": [
+      "index"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
